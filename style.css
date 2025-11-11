@@ -1,0 +1,41 @@
+body{
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    background-color: #baf7ba;
+    color: #006400;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+header{
+    color: #006400;
+    padding: 20px;
+    font-size: 1.5rem;
+}
+
+nav{
+   padding: 10px;
+}
+nav a{
+    color: #006400;
+    text-decoration:double;
+    padding: 10px 15px;
+    display: block;
+    font-weight: bold;
+    transition: 0.3s;
+    font-size: 1.3rem;
+    gap: 100px
+}
+button{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: #006400;
+    font-weight: bold;
+    background-color: #67eca1;
+    border-radius: 10px 100px / 120px;
+    border-color: #67eca1;
+    box-shadow: #67eca1;
+    padding: 9px;
+    margin: 10px;
+    font-size: 1.3rem;
+}
+
